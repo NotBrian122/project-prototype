@@ -1,0 +1,147 @@
+/*General styling*/
+
+/*
+* {
+    outline: 1px solid rgba(255,0,0,0.3);
+  }
+
+*/
+#navBar {
+    z-index: 100;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    padding: 5px;
+}
+#navBar .nav-link {
+      color: #ccc;
+    }
+#navBar .nav-link.active {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+
+#heading {
+    width: 100%;
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    
+}
+h1{
+ margin-left: 25%;
+}
+body {
+    margin-top: 0;
+    margin-bottom: 670px; 
+    background-color: #f5f5f5;
+}
+
+.container {
+    margin: 70px 0 10px 20px;
+    background-color: rgb(0, 119, 255);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.list-group.list-group-horizontal {
+    width: 100%;
+}
+
+.list-group.list-group-horizontal .list-group-item {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 0;
+    min-width: 0;
+}
+.list-group-item {
+    border: 1px solid #dee2e6;
+}
+
+
+
+/*Main page styling*/
+#assingmentsDue{
+    margin-top: 30px;
+   width: 80%;
+    margin-left: 10%;
+}
+#moduleCards{
+    margin-top:10px;
+    width: 25rem;
+    margin-left: 1rem;
+    margin-right: 0;
+}
+
+#moduleContainer{
+    margin-bottom: 90px;
+}
+#mainIndexContainer{
+    background-color: rgb(221, 218, 218);
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/*chatblock page
+*/
+
+#chatpageTabs {
+      padding: 20px;
+}
+
+    /* Chat block */
+#chatBlock{
+    background-color: rgb(221, 218, 218);
+    height: calc(100vh - 240px);
+    border-radius: 10px;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
+
+.user-list {
+    height: calc(100vh - 180px);
+    overflow-y: auto;
+}
+.textO {
+    align-self: flex-start;
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.textU {
+    align-self: flex-end;
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.chatbox {
+    margin-top: 10px;
+}
+/*Upload page*/
+#uploadPageCard{
+  
+    margin-left: 25%;
+    margin-top: 20px;
+   
+}
+#uploadPageCard img{
+    width: 80%;
+    margin-left: 10%;
+}

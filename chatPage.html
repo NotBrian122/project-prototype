@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat Page</title>
+ <link rel="stylesheet" href="/style.css">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<body>
+
+<!-- Bottom Navigation -->
+<ul class="nav nav-pills nav-fill" id="navBar">
+  <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+  <li class="nav-item"><a class="nav-link active" href="#">Chat</a></li>
+  <li class="nav-item"><a class="nav-link" href="/Upload.html">Upload</a></li>
+  <li class="nav-item"><a class="nav-link" href="/about.html">About</a></li>
+</ul>
+
+<!-- Header -->
+<div id="heading">
+  <h1 class="h4 m-15">Chat Page</h1>
+</div>
+
+<!-- Main Chat Layout -->
+<div id="chatpageTabs" class="container-fluid">
+  <div class="row">
+
+    <!-- User List -->
+    <div class="col-3">
+      <ul class="list-group user-list">
+        <li class="list-group-item">User 1</li>
+        <li class="list-group-item">User 2</li>
+        <li class="list-group-item">User 3</li>
+        <li class="list-group-item">User 4</li>
+        <li class="list-group-item"><a href="createChat.html" style="text-decoration: none;color: aqua;">Create Chat++</a> </li>
+      </ul>
+    </div>
+
+    <!-- Chat Area -->
+    <div class="col-9 d-flex flex-column">
+
+      <div id="chatBlock">
+        <div class="textO">Hello! 👋</div>
+        <div class="textU">Hi</div>
+        <div class="textO">This is a sample wireframe chat thats used to display our main feature</div>
+        <div class="textU">Wow lots of work has went into this, slowly dying inside </div>
+          <div class="textO">too lazy to type</div>
+        <div class="textU">Yes </div>
+      </div>
+
+      <div class="chatbox">
+        <input type="text" class="form-control" placeholder="Type a message...">
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
